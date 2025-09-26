@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Alfamart Universitas Nusa Putra"
+      },
+      "geometry": {
+        "coordinates": [106.87360871809034, -6.905362272138817],
+        "type": "Point"
+      },
+      "id": 0
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Lingkungan Universitas Nusa Putra"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [106.87319601457023, -6.90484099943572],
+            [106.87321830535194, -6.9052237027252374],
+            [106.87342416727523, -6.905235418127006],
+            [106.873365162266, -6.9055608458429845],
+            [106.87372050354878, -6.905438485047654],
+            [106.87372050354878, -6.905057083644593],
+            [106.87359593741638, -6.904859223409105],
+            [106.87355004463097, -6.9049334210072715],
+            [106.87319601457023, -6.90484099943572]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Universitas Nusa Putra"
+      },
+      "geometry": {
+        "coordinates": [106.87348241296547, -6.905072652236726],
+        "type": "Point"
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Masjid Raya Raudhatul Irfan"
+      },
+      "geometry": {
+        "coordinates": [106.8733267144591, -6.905765460587645],
+        "type": "Point"
+      },
+      "id": 4
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Jl. Raya Cibadak"
+      },
+      "geometry": {
+        "coordinates": [
+          [106.87218248739481, -6.90573159701087],
+          [106.87450361592215, -6.905541552480145]
+        ],
+        "type": "LineString"
+      },
+      "id": 4
+    }
+  ]
+}
